@@ -1,0 +1,6 @@
+asset_id,nom,type_actif,systeme,version,importance,exposition_internet,impact_metier,cve_id,statut_applicabilite,source_applicabilite,plage_versions_affectees
+ASSET-001,SRV-SIMU-WEB,Serveur applicatif,Apache Log4j,2.14.1,Critique,Oui,Critique,CVE-2021-44228,A_VERIFIER,,
+ASSET-001,SRV-SIMU-WEB,Serveur applicatif,Apache Commons Text,1.9,Très élevée,Oui,Très élevé,CVE-2022-42889,A_VERIFIER,,
+ASSET-002,SRV-SIMU-FICHIER,Serveur,Microsoft Windows Server,2019,Critique,Non,Critique,CVE-2021-34527,A_VERIFIER,,
+ASSET-003,POSTE-SIMU-01,Poste utilisateur,Microsoft Windows,10 22H2,Élevée,Non,Moyenne,CVE-2019-0708,A_VERIFIER,,
+ASSET-004,FW-SIMU-01,Pare-feu,Palo Alto PAN-OS,10.2.0,Critique,Oui,Critique,CVE-2024-3400,A_VERIFIER,,

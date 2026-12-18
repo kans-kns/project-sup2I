@@ -1,0 +1,73 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.venv*/
+env/
+.env/
+.env
+.env.*
+!.env.example
+build/
+dist/
+*.egg-info/
+.eggs/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Secrets and credentials
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets.*
+*secret*
+*password*
+*credential*
+credentials.json
+service-account*.json
+
+# Local and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+~$*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Local reports and office artifacts
+rapport/
+*.pdf
+*.doc
+*.docx
+
+# Python packaging and tooling
+.ipynb_checkpoints/
+.pyre/
+.pytype/
+.hypothesis/
+pytestdebug.log
+.pytest_cache/
+
+# Streamlit local state
+.streamlit/*
+!.streamlit/config.toml
+.streamlit/secrets*.toml
